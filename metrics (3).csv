@@ -1,0 +1,18 @@
+metric,label,value
+kpi,"Superhost occupancy advantage, entire homes (percentage points)",7.5
+kpi,Superhost reviews vs. regular hosts (times as many),2.9
+kpi,Neighborhoods above the citywide unavailability rate,14.0
+kpi,Cheapest-quartile occupancy premium (percentage points),11.1
+ranking,Capitol Hill,48.4
+ranking,Shaw,43.5
+ranking,Union Station,43.1
+ranking,Dupont Circle,42.4
+trend,2026-09-20,68.6
+trend,2026-09-21,60.5
+trend,2026-09-22,64.4
+trend,2026-09-23,65.3
+trend,2026-09-24,64.3
+trend,2026-09-25,67.8
+trend,2026-09-26,66.3
+trend,2026-09-27,55.6
+trend,2026-09-28,53.8
